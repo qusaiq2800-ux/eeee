@@ -1,0 +1,121 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "Anti-AI Designer",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "project_context": {
+    "app_name": "Entertainment Randomizer (Arabic)",
+    "type": "Utility/Entertainment",
+    "target_audience": "Indecisive Arabic speakers looking for entertainment",
+    "language": "Arabic (RTL)",
+    "theme": "Dark Mode (Cinematic/Neon)"
+  },
+  "design_system": {
+    "typography": {
+      "font_family_heading": "Cairo, sans-serif",
+      "font_family_body": "Tajawal, sans-serif",
+      "scale": {
+        "h1": "text-4xl md:text-6xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-semibold",
+        "h3": "text-2xl font-medium",
+        "body": "text-base md:text-lg leading-relaxed"
+      },
+      "import_url": "https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&family=Tajawal:wght@300;400;500;700&display=swap"
+    },
+    "colors": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "primary": "#8b5cf6",
+      "primary_foreground": "#ffffff",
+      "card": "#18181b",
+      "card_foreground": "#fafafa",
+      "border": "#27272a",
+      "accents": {
+        "movies": "#f43f5e",
+        "games": "#10b981",
+        "series": "#3b82f6",
+        "youtube": "#ef4444"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-8",
+      "element_gap": "gap-4"
+    },
+    "layout": {
+      "direction": "rtl",
+      "grid_strategy": "Bento Grid (2x2 on mobile, 4x1 or 2x2 on desktop)",
+      "container_width": "max-w-5xl mx-auto"
+    },
+    "visual_enhancers": {
+      "glassmorphism": "bg-black/40 backdrop-blur-xl border border-white/10",
+      "neon_glow": "shadow-[0_0_20px_rgba(139,92,246,0.3)]",
+      "gradients": "bg-gradient-to-br from-zinc-900 to-black"
+    }
+  },
+  "assets": {
+    "images": {
+      "movies": {
+        "url": "https://images.unsplash.com/photo-1766425597359-08c8f7585ba4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxjaW5lbWF0aWMlMjBtb3ZpZSUyMHRoZWF0ZXIlMjBwb3Bjb3JufGVufDB8fHx8MTc3MDU5NTEyMXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Cinematic movie theater",
+        "category": "Movies"
+      },
+      "games": {
+        "url": "https://images.unsplash.com/photo-1766051666522-9cfa12675f5b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHxnYW1lciUyMG5lb24lMjByb29tJTIwc2V0dXB8ZW58MHx8fHwxNzcwNTk1MTI1fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Neon gaming setup",
+        "category": "Games"
+      },
+      "series": {
+        "url": "https://images.unsplash.com/photo-1641232458416-feace752b346?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxjb3p5JTIwbGl2aW5nJTIwcm9vbSUyMHR2JTIwc2VyaWVzfGVufDB8fHx8MTc3MDU5NTEzMHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Cozy living room TV",
+        "category": "Series"
+      },
+      "youtube": {
+        "url": "https://images.unsplash.com/photo-1673767297353-0a4c8ad61b05?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwxfHx5b3V0dWJlJTIwY29udGVudCUyMGNyZWF0b3IlMjBzdHVkaW98ZW58MHx8fHwxNzcwNTk1MTM1fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Content creator studio",
+        "category": "YouTube"
+      }
+    },
+    "icons": "lucide-react"
+  },
+  "components": {
+    "CategoryCard": {
+      "description": "Interactive card for selecting a category. Should have a hover effect that scales up slightly and reveals a colored border matching the category accent.",
+      "path": "src/components/CategoryCard.js"
+    },
+    "SuggestionReveal": {
+      "description": "The main action area. Uses a 'slot machine' or 'card flip' animation to reveal the random suggestion.",
+      "path": "src/components/SuggestionReveal.js"
+    },
+    "Button": {
+      "style": "Shadcn Button with custom neon glow effect on hover.",
+      "path": "src/components/ui/button.js"
+    }
+  },
+  "instructions_to_main_agent": [
+    "CRITICAL: Set the document direction to RTL by adding 'dir=rtl' to the html or body tag.",
+    "Import the Arabic fonts (Cairo and Tajawal) in index.css or index.html immediately.",
+    "Use the 'dark' class on the html element to enforce Dark Mode.",
+    "Implement the 'CategoryCard' component using the provided image URLs as backgrounds with a dark overlay for text readability.",
+    "The 'SuggestionReveal' component should be the focal point. Use framer-motion for the reveal animation.",
+    "Ensure all text is in Arabic. Use placeholders like 'شو رح نحضر اليوم؟' (What are we watching today?) for the hero.",
+    "Do not use gradients for text, only for backgrounds or borders.",
+    "Use 'lucide-react' for icons (e.g., Film, Gamepad, Tv, Youtube).",
+    "Mock the data for now with a list of real Arabic/International titles in Arabic script."
+  ],
+  "universal_guidelines": [
+    "Avoid generic centered layouts. Use asymmetry where possible.",
+    "Use 2-3x more spacing than typical designs.",
+    "Every interaction needs micro-animations.",
+    "No 'AI slop' aesthetics (generic gradients, rounded everything). Mix sharp and round edges.",
+    "Use 'sonner' for toasts."
+  ]
+}
